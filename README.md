@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Mahak 👋
 
-<!--
-**mahak-rk/mahak-rk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **2nd Year BCA Student** passionate about **Full-Stack Web Development**. Currently, I am sharpening my JavaScript skills and building real-world web projects.
 
-Here are some ideas to get you started:
+- 🔭 **Currently learning:** JavaScript (ES6+), React.js, Node.js & Modern Web Development
+- 💻 **Core Skills:** HTML5, CSS3, JavaScript, SQL, Python, Java, C
+- 🎯 **Goal:** Securing a Web Development Internship and building impactful full-stack applications
+- ⚡ **Certifications:** Go Programming | Currently pursuing JavaScript Certification on freeCodeCamp
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Tools
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+![Python](https://shields.io)
+![Java](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
