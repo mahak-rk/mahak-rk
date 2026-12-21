@@ -7,7 +7,7 @@ I am a **2nd Year BCA Student** passionate about **Full-Stack Web Development**.
 - 🎯 **Goal:** Securing a Web Development Internship and building real-world full-stack applications
 - ⚡ **Certifications:** Go Programming | Currently pursuing JavaScript Certification on freeCodeCamp
 
-#### 🛠️ Tech Stack & Tools
+##### 🛠️ Tech Stack & Tools
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![SQL](https://shields.io)
