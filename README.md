@@ -8,11 +8,8 @@ I am a **2nd Year BCA Student** passionate about **Full-Stack Web Development**.
 - ⚡ **Certifications:** Go Programming | Currently pursuing JavaScript Certification on freeCodeCamp
 
 ##### 🛠️ Tech Stack & Tools
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![SQL](https://shields.io)
-![Python](https://shields.io)
-![Java](https://shields.io)
-![C](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+- **Frontend:** HTML5, CSS3
+- **Database:** SQL
+- **Programming Languages:** Python, Java, C *(Currently learning JavaScript)*
+- **Tools:** Git, GitHub, VS Code
+
